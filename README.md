@@ -1,5 +1,5 @@
 # 💫 About Me:
-A gamified learning platform to teach Java & programming concepts<br>Web development projects (React, Firebase, AI-based apps)<br>Improving UI/UX and integrating AI features<br>Advanced DSA, Data Science, OOPS concepts, and Full Stack Development<br>Java, OOP, React.js, and problem solving<br>I love turning boring concepts into interactive games 🎮
+A gamified learning platform to teach Java & programming concepts<br>Web development projects (React, Firebase, AI-based apps)<br>Improving UI/UX and integrating AI features<br>Advanced DSA, Data Science, OOPS concepts, and Full Stack Development<br>Java, OOP, React.js, Python and problem solving<br>I love turning boring concepts into interactive games 🎮
 
 
 ## 🌐 Socials:
